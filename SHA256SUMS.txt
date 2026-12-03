@@ -1,0 +1,2 @@
+0af60cf817d731755d166bdb41a7dba97594e0c14d8d806951660689ff0ed502  KineT-rex-v1.0.0-Setup-CPU.exe
+c33629095ed65530b6abd3cb062d0bcea0b98bad580b9b82c9b464e880148b51  KineT-rex-v1.0.0-Setup-CUDA.exe
