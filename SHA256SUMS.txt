@@ -1,2 +1,2 @@
-1b15b8c5141f80da99e20145c33f3e8b725f5ce7988dc7e980974c554d6c9492  KineT-rex-v1.0.0-Setup-CPU.exe
-8d918ce79a123de6b2a3f351e711d4d9cb7b7a6f72fb789b0dc1202f56055964  KineT-rex-v1.0.0-Setup-CUDA.exe
+73c546ff0dd0e8d2cf1e17a2dbaedb3a1033808351b2e5993ee961ad51a2890f  KineT-rex-v1.0.0-Setup-CPU.exe
+3e45cb6c84a06e39fab063043ddec0a75e3c3f467e6c227ccd9696a1b2a7bd13  KineT-rex-v1.0.0-Setup-CUDA.exe
