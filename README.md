@@ -7,12 +7,12 @@
 - **Model Weights (Hugging Face):** [Flint-v1.1-NVFP4-GGUF](https://huggingface.co/Blaze-Workshop/Flint-v1.1-NVFP4-GGUF) · [Qwen4-35B-A3B-GGUF](https://huggingface.co/Blaze-Workshop/Qwen4-35B-A3B-GGUF)
 - **Bug Reports & Feedback:** [Open an Issue](https://github.com/Blaze-Workshop/KineT-rex-Docs/issues/new/choose)
 
-## Windows Installers (v1.0.0)
+## Windows Installers (v1.0.0 — Dec 13 Refresh)
 
 | Edition | Target Hardware | Size | SHA-256 | VirusTotal |
 | --- | --- | --- | --- | --- |
-| **CUDA Edition** (`KineT-rex-v1.0.0-Setup-CUDA.exe`) | Tier 2: NVIDIA GTX 1650 (4 GB VRAM) and newer | `559.27 MiB` (`586,441,225` bytes) | `3e45cb6c84a06e39fab063043ddec0a75e3c3f467e6c227ccd9696a1b2a7bd13` | [VirusTotal Report](https://www.virustotal.com/gui/file/3e45cb6c84a06e39fab063043ddec0a75e3c3f467e6c227ccd9696a1b2a7bd13?nocache=1) |
-| **CPU-Only Edition** (`KineT-rex-v1.0.0-Setup-CPU.exe`) | Tier 1: Any modern x86_64 Windows PC (AVX2 / AVX-512) | `34.21 MiB` (`35,872,208` bytes) | `73c546ff0dd0e8d2cf1e17a2dbaedb3a1033808351b2e5993ee961ad51a2890f` | [VirusTotal Report](https://www.virustotal.com/gui/file/73c546ff0dd0e8d2cf1e17a2dbaedb3a1033808351b2e5993ee961ad51a2890f?nocache=1) |
+| **CUDA Edition** (`KineT-rex-v1.0.0-Setup-CUDA.exe`) | Tier 2: NVIDIA GTX 1650 (4 GB VRAM) and newer | `559.27 MiB` (`586,441,225` bytes) | `61a8e0b1bccebdaa1963b5c389e471582af35ecbb97fb908330069b9217ff772` | [VirusTotal Report](https://www.virustotal.com/gui/file/61a8e0b1bccebdaa1963b5c389e471582af35ecbb97fb908330069b9217ff772?nocache=1) |
+| **CPU-Only Edition** (`KineT-rex-v1.0.0-Setup-CPU.exe`) | Tier 1: Any modern x86_64 Windows PC (AVX2 / AVX-512) | `34.21 MiB` (`35,872,208` bytes) | `f9005b5343caef972e95f3c0984494d60c1496ae727196157ef48dd3d9ff12ce` | [VirusTotal Report](https://www.virustotal.com/gui/file/f9005b5343caef972e95f3c0984494d60c1496ae727196157ef48dd3d9ff12ce?nocache=1) |
 
 ## Quick Start
 
