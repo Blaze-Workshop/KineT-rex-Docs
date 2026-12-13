@@ -11,8 +11,8 @@
 
 | Edition | Target Hardware | Size | SHA-256 | VirusTotal |
 | --- | --- | --- | --- | --- |
-| **CUDA Edition** (`KineT-rex-v1.0.0-Setup-CUDA.exe`) | Tier 2: NVIDIA GTX 1650 (4 GB VRAM) and newer | `559.27 MiB` (`586,441,225` bytes) | `61a8e0b1bccebdaa1963b5c389e471582af35ecbb97fb908330069b9217ff772` | [VirusTotal Report](https://www.virustotal.com/gui/file/61a8e0b1bccebdaa1963b5c389e471582af35ecbb97fb908330069b9217ff772?nocache=1) |
-| **CPU-Only Edition** (`KineT-rex-v1.0.0-Setup-CPU.exe`) | Tier 1: Any modern x86_64 Windows PC (AVX2 / AVX-512) | `34.21 MiB` (`35,872,208` bytes) | `f9005b5343caef972e95f3c0984494d60c1496ae727196157ef48dd3d9ff12ce` | [VirusTotal Report](https://www.virustotal.com/gui/file/f9005b5343caef972e95f3c0984494d60c1496ae727196157ef48dd3d9ff12ce?nocache=1) |
+| **CUDA Edition** (`KineT-rex-v1.0.0-Setup-CUDA.exe`) | Tier 2: NVIDIA GTX 1650 (4 GB VRAM) and newer | `559.30 MiB` (`586,467,685` bytes) | `61a8e0b1bccebdaa1963b5c389e471582af35ecbb97fb908330069b9217ff772` | [VirusTotal Report](https://www.virustotal.com/gui/file/61a8e0b1bccebdaa1963b5c389e471582af35ecbb97fb908330069b9217ff772?nocache=1) |
+| **CPU-Only Edition** (`KineT-rex-v1.0.0-Setup-CPU.exe`) | Tier 1: Any modern x86_64 Windows PC (AVX2 / AVX-512) | `34.24 MiB` (`35,898,670` bytes) | `f9005b5343caef972e95f3c0984494d60c1496ae727196157ef48dd3d9ff12ce` | [VirusTotal Report](https://www.virustotal.com/gui/file/f9005b5343caef972e95f3c0984494d60c1496ae727196157ef48dd3d9ff12ce?nocache=1) |
 
 ## Quick Start
 
